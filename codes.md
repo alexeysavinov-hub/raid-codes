@@ -1,9 +1,10 @@
 # Промокоды: RAID: Shadow Legends
 
-Обновлено: 2026-12-04 15:43 UTC · всего кодов: 147
+Обновлено: 2026-12-05 16:09 UTC · всего кодов: 148
 
 | Код | Что даёт | Впервые замечен |
 | --- | --- | --- |
+| `FROSTKING` | FROSTKING - Tatura Rimehide, XP Brews, Silver and Ascension Potions (expires September 1, 2027) (new!) | 2026-12-05 |
 | `2GTTrickortreat` | 2GTTrickortreat - energy, brews, and silver (new!) | 2026-11-04 |
 | `Raidoween` | Raidoween - 250 energy and brews (new!) | 2026-11-04 |
 | `Podcast2` | Podcast2 — 15 XP Brews, 1 Epic Skill Tome, 1 Energy Refill, 300k Silver | 2026-11-03 |
