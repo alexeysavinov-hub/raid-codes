@@ -1,9 +1,12 @@
 # Промокоды: LUDUS: Merge Arena PvP
 
-Обновлено: 2026-12-09 22:10 UTC · всего кодов: 145
+Обновлено: 2026-12-10 23:48 UTC · всего кодов: 148
 
 | Код | Что даёт | Впервые замечен |
 | --- | --- | --- |
+| `KVMRTQZBLEWA` | KVMRTQZBLEWA - 1-day Ludus Royal, 1000 gold (Valid until December 31st) | 2026-12-10 |
+| `HXPNDGYSFUCJ` | HXPNDGYSFUCJ - 50 emeralds, 1000 gold (Valid until December 31st) | 2026-12-10 |
+| `WBTLAQEMRZKN` | WBTLAQEMRZKN - 4 Ethereal Crystals, 1000 gold (Valid until December 31st) | 2026-12-10 |
 | `HELLHOUND` | HELLHOUND - cannonballs (expires December 08th) (new!) | 2026-12-07 |
 | `FREEMAN` | FREEMAN - compasses (expires December 03rd) (new!) | 2026-11-30 |
 | `TORNADO` | TORNADO - cannonballs (expires November 17th) (new!) | 2026-11-15 |
