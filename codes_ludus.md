@@ -1,9 +1,10 @@
 # Промокоды: LUDUS: Merge Arena PvP
 
-Обновлено: 2026-12-12 22:57 UTC · всего кодов: 148
+Обновлено: 2026-12-13 22:40 UTC · всего кодов: 149
 
 | Код | Что даёт | Впервые замечен |
 | --- | --- | --- |
+| `PYROMANIA` | PYROMANIA - 5 Diving Masks, 2,000 Gold, 3 Gloves (expires December 17th) (new!) | 2026-12-13 |
 | `HXPNDGYSFUCJ` | HXPNDGYSFUCJ - 50 emeralds, 1000 gold (Valid until December 31st) | 2026-12-10 |
 | `KVMRTQZBLEWA` | KVMRTQZBLEWA - 1-day Ludus Royal, 1000 gold (Valid until December 31st) | 2026-12-10 |
 | `WBTLAQEMRZKN` | WBTLAQEMRZKN - 4 Ethereal Crystals, 1000 gold (Valid until December 31st) | 2026-12-10 |
