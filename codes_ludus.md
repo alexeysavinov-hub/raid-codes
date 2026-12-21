@@ -1,9 +1,10 @@
 # Промокоды: LUDUS: Merge Arena PvP
 
-Обновлено: 2026-12-20 13:05 UTC · всего кодов: 149
+Обновлено: 2026-12-21 16:42 UTC · всего кодов: 150
 
 | Код | Что даёт | Впервые замечен |
 | --- | --- | --- |
+| `BOILLAKE` | BOILLAKE - cannonballs (new!) | 2026-12-21 |
 | `PYROMANIA` | PYROMANIA - 5 Diving Masks, 2,000 Gold, 3 Gloves (expires December 17th) (new!) | 2026-12-13 |
 | `HXPNDGYSFUCJ` | HXPNDGYSFUCJ - 50 emeralds, 1000 gold (Valid until December 31st) | 2026-12-10 |
 | `KVMRTQZBLEWA` | KVMRTQZBLEWA - 1-day Ludus Royal, 1000 gold (Valid until December 31st) | 2026-12-10 |
